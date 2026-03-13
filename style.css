@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(51, 68, 216);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+    
+.pai{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    margin: 30px auto;
+    max-width: 500px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+button{
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+.mais{
+    background-color: green;
+    color: white;
+}
+.menos{
+    background-color: red;
+    color: white;
+}
+.numero{
+    font-size: 32px;
+    font-weight: bold;
+}
